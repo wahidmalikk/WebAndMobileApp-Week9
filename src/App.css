@@ -1,0 +1,18 @@
+/* Center everything on the page */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Makes the page take up full height of screen */
+  background-color: #ffffff; /* Ensures background is white */
+}
+
+/* Ensure the React root container stacks items vertically */
+#root {
+  display: flex;
+  flex-direction: column; /* Stacks your counters on top of each other */
+  align-items: center;    /* Aligns them down the middle */
+  gap: 20px;              /* Adds space between the components */
+  text-align: center;     /* Centers the text inside the components */
+}
